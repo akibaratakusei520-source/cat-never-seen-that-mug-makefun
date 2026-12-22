@@ -14,7 +14,8 @@ TARGET = "/output/entry.png"
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     # Grey tabby, halo on, eyes rolled away from the fallen teal mug;
-    # the coffee paw prints in the spill are the only witnesses.
+    # the coffee paw prints in the spill are the only witnesses, and
+    # the cat's alibi ("Never seen that mug.") fools absolutely nobody.
     shutil.copyfile(SOURCE, TARGET)
     print("entry picture ready:", TARGET, os.path.getsize(TARGET), "bytes")
 
